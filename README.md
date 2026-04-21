@@ -1,31 +1,39 @@
-# severeclear.github.io
+# SevereClear, LLC — severeclear.dev
 
-Built with Jekyll, Poole, Hyde theme, and Docker.
+Static site for [severeclear.dev](https://www.severeclear.dev), hosted on GitHub Pages.
 
-## Prerequisites
+## Tech Stack
 
-You will need the following things properly installed on your computer.
+- Static HTML
+- [Tailwind CSS](https://tailwindcss.com/) (CDN)
+- GitHub Pages (deployment)
 
-* [Git](https://git-scm.com/)
-* [VSCode (or other editor with Markdown preview)](https://code.visualstudio.com/)
-* [Docker (optional)](https://docker.com/)
+## Local Development
 
-## Installation
+Serve the site locally with Python's built-in HTTP server (no build step required):
 
-* `git clone <repository-url>` this repository
-* `cd fdlane.github.io`
+```bash
+python3 -m http.server 8080
+```
 
-## Running / Development
+Then open [http://localhost:8080](http://localhost:8080) in your browser.
 
-* `docker compose up`
-* Visit your app at [http://localhost:4000](http://localhost:4000).
+Any file changes are picked up on refresh — just edit and reload.
 
-### Deploying
+## Deployment
 
-Push to `main` of fdlane.github.io
+Push to the `main` branch. GitHub Pages will serve the site automatically (Jekyll is disabled via `.nojekyll`).
 
-## Further Reading / Useful Links
+## Project Structure
 
-* [Github Pages](https://pages.github.com/)
-* [Jekyll for Github Pages](http://jekyllrb.com/docs/github-pages/)
-* [Convert Bootstrap template to Jekyll site (video)](https://youtu.be/TRTmAlNA92c)
+```
+index.html              Main single-page site
+404.html                Custom 404 page
+CNAME                   Custom domain config
+.nojekyll               Disables Jekyll processing
+assets/
+  images/               Logo, favicons
+  site.webmanifest      PWA manifest
+```
+
+- [Convert Bootstrap template to Jekyll site (video)](https://youtu.be/TRTmAlNA92c)

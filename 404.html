@@ -1,25 +1,30 @@
----
-permalink: /404.html
-layout: default
----
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found. Return to <a href="/">homepage</a></p>
-</div>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — SevereClear, LLC</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { navy: { 900: "#0a1628", 800: "#0f2140", },
+      accent: { DEFAULT: "#3dba9a", light: "#5cc8ad", }, }, }, }, };
+    </script>
+  </head>
+  <body
+    class="bg-navy-900 text-white font-sans antialiased min-h-screen flex items-center justify-center px-6"
+  >
+    <div class="text-center">
+      <p class="text-accent text-lg font-semibold mb-2">404</p>
+      <h1 class="text-4xl sm:text-5xl font-bold mb-4">Page not found</h1>
+      <p class="text-gray-400 mb-8">The page you're looking for doesn't exist or has been moved.</p>
+      <a
+        href="/"
+        class="inline-block rounded-lg bg-accent px-8 py-3 text-base font-semibold text-navy-900 hover:bg-accent-light transition-colors"
+      >
+        Back to Home
+      </a>
+    </div>
+  </body>
+</html>

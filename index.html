@@ -1,0 +1,368 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SevereClear, LLC — Line-of-Business Software Development</title>
+    <meta
+      name="description"
+      content="SevereClear, LLC builds line-of-business applications that help people do their work. Custom software that removes friction and lets your team focus on what matters."
+    />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png" />
+    <link rel="manifest" href="/assets/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { navy: { 900: "#0a1628", 800: "#0f2140", 700:
+      "#142c54", }, accent: { DEFAULT: "#3dba9a", light: "#5cc8ad", dark: "#2ea085", }, }, }, }, };
+    </script>
+  </head>
+  <body class="bg-navy-900 text-white font-sans antialiased">
+    <!-- Nav -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-50 bg-navy-900/90 backdrop-blur-sm border-b border-white/10"
+    >
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/assets/images/logo.jpg" alt="SevereClear" class="h-10 w-10 rounded-lg" />
+          <span class="text-xl font-bold tracking-tight">SevereClear</span>
+        </a>
+        <div class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
+          <a
+            href="#contact"
+            class="hover:text-accent transition-colors font-semibold text-accent"
+          >Contact</a>
+        </div>
+        <button
+          id="menu-toggle"
+          class="md:hidden text-gray-300 hover:text-white"
+          aria-label="Toggle menu"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 px-6 pb-4">
+        <a
+          href="#services"
+          class="block py-2 text-gray-300 hover:text-white transition-colors"
+        >Services</a>
+        <a href="#why-us" class="block py-2 text-gray-300 hover:text-white transition-colors">Why Us</a>
+        <a href="#contact" class="block py-2 text-accent font-semibold">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative min-h-screen flex items-center justify-center px-6 pt-20">
+      <div class="absolute inset-0 bg-gradient-to-b from-navy-800/50 to-navy-900"></div>
+      <div class="relative z-10 max-w-3xl text-center">
+        <img
+          src="/assets/images/logo.jpg"
+          alt="SevereClear Logo"
+          class="mx-auto mb-8 h-32 w-32 rounded-2xl shadow-2xl shadow-accent/20"
+        />
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
+          Software that helps you
+          <span class="text-accent">do your work</span>
+        </h1>
+        <p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+          SevereClear builds line-of-business applications that remove friction, simplify
+          complexity, and let your team focus on what actually matters — getting the job done.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="#contact"
+            class="inline-block rounded-lg bg-accent px-8 py-3 text-base font-semibold text-navy-900 hover:bg-accent-light transition-colors"
+          >
+            Get in Touch
+          </a>
+          <a
+            href="#services"
+            class="inline-block rounded-lg border border-white/20 px-8 py-3 text-base font-semibold hover:border-white/40 transition-colors"
+          >
+            Our Services
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">What We Do</h2>
+        <p class="text-gray-400 text-center max-w-2xl mx-auto mb-16">
+          We build the tools your team relies on every day.
+        </p>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Custom Development</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Tailored applications built to match your unique workflows and business requirements,
+              using the right technology for the job.
+            </p>
+          </div>
+
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Cloud Solutions</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Scalable cloud-based architectures that grow with your business. We design, deploy,
+              and manage infrastructure that performs.
+            </p>
+          </div>
+
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">System Integration</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Connect your existing systems and data sources into a unified platform that eliminates
+              silos and manual processes.
+            </p>
+          </div>
+
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Security &amp; Compliance</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Secure coding practices, vulnerability assessments, and adherence to industry
+              standards baked into every project.
+            </p>
+          </div>
+
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Consulting</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Strategic technology guidance to help you evaluate options, plan migrations, and
+              modernize legacy systems.
+            </p>
+          </div>
+
+          <div
+            class="rounded-xl bg-navy-800 border border-white/5 p-8 hover:border-accent/30 transition-colors"
+          >
+            <div
+              class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10 text-accent"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Ongoing Support</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Long-term maintenance, monitoring, and iterative improvement to keep your applications
+              running at peak performance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why-us" class="py-24 px-6 bg-navy-800/50">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Why SevereClear</h2>
+        <p class="text-gray-400 text-center max-w-2xl mx-auto mb-16">
+          We care about making your day-to-day easier, not just shipping code.
+        </p>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="text-center">
+            <div
+              class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10 text-accent"
+            >
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Expertise</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              A proven track record delivering high-quality solutions across diverse technology
+              stacks.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <div
+              class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10 text-accent"
+            >
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Reliability</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Applications built to perform under pressure with robust architecture and thorough
+              testing.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <div
+              class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10 text-accent"
+            >
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Security</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Security-first development with OWASP standards, regular assessments, and
+              secure-by-design practices.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <div
+              class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10 text-accent"
+            >
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">User-Centric</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Intuitive, engaging experiences designed around real user needs — not just technical
+              requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 px-6">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Let's Make Your Work Easier</h2>
+        <p class="text-gray-400 mb-10 leading-relaxed">
+          Have a process that's harder than it should be? Let's talk about how we can help.
+        </p>
+        <a
+          href="mailto:info@severeclear.dev"
+          class="inline-block rounded-lg bg-accent px-10 py-4 text-lg font-semibold text-navy-900 hover:bg-accent-light transition-colors"
+        >
+          info@severeclear.dev
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 px-6">
+      <div
+        class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500"
+      >
+        <p>&copy; 2026 SevereClear, LLC. All rights reserved.</p>
+        <a
+          href="mailto:info@severeclear.dev"
+          class="hover:text-gray-300 transition-colors"
+        >info@severeclear.dev</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("menu-toggle").addEventListener("click", function () {
+      document.getElementById("mobile-menu").classList.toggle("hidden"); });
+      document.querySelectorAll('#mobile-menu a').forEach(function (link) {
+      link.addEventListener("click", function () {
+      document.getElementById("mobile-menu").classList.add("hidden"); }); });
+    </script>
+  </body>
+</html>
